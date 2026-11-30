@@ -18,6 +18,7 @@ authors = [
     { name = "Stefan Furne", email = "stefan@furne.net" }
 ]
 dependencies = [
+    "msgspec>=0.23.0",
     "packaging>=26.0",
     "requests>=2.33.1",
     "requests-cache>=1.3.1",
@@ -58,8 +59,20 @@ extend-select = ["I"]
 [tool.zuban]
 strict = true
 
+[tool.datamodel-codegen]
+input = "schemas/jsonstat2.json"
+input-file-type = "jsonschema"
+output = "src/pxweb/_generated/jsonstat2.py"
+output-model-type = "msgspec.Struct"
+target-python-version = "3.11"
+use-standard-collections = true
+use-union-operator = true
+use-msgspec-tagged-unions = true
+formatters = ["ruff-format", "ruff-check"]
+
 [dependency-groups]
 dev = [
+    "datamodel-codegen>=0.106.0",
     "pre-commit>=4.4.0",
     {include-group = "nox"},
     {include-group = "tests"},
