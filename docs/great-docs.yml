@@ -1,0 +1,67 @@
+module: pxweb
+parser: numpy
+dynamic: true
+github_style: icon
+repo: https://github.com/stefur/pxwebpy
+site_url: https://stefur.github.io/pxwebpy
+skill:
+  enabled: false
+authors:
+  - name: Stefan Furne
+    role: Author
+    email: stefan@furne.net
+
+hero:
+  enabled: true
+  tagline: "Client library for the PxWeb API to easily load data into a DataFrame."
+  starfield: true
+
+nav_icons:
+  navbar:
+    User Guide: book-open
+    Examples: chef-hat
+    Contributing: file-heart
+    Reference: code
+    Changelog: history
+
+sections:
+  - title: Contributing
+    dir: contributing
+    navbar_after: User Guide
+  - title: Examples
+    dir: examples
+    navbar_after: User Guide
+  
+# reference:
+#   - title: Classes
+#     desc: Main classes provided by the package
+#     contents:
+#       - name: PxApi
+#         members: true  # 13 methods listed below
+
+#   - title: PxApi Methods
+#     desc: Methods for the PxApi class
+#     contents:
+#       - PxApi.get_config
+#       - PxApi.search
+#       - PxApi.get_code_list
+#       - PxApi.get_table_metadata
+#       - PxApi.get_table_variables
+#       - PxApi.get_table_data
+#       - PxApi.get_table_data_iter
+#       - PxApi.get_table_data_all
+#       - PxApi.get_table_data_all_iter
+#       - PxApi.all_tables
+#       - PxApi.tables_on_path
+#       - PxApi.get_paths
+
+#   - title: Functions
+#     desc: Utility functions
+#     contents:
+#       - get_known_apis
+
+site:
+    code-overflow: wrap
+    highlight-style: github
+    code-block-border-left: secondary
+    css: style.css

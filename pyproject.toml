@@ -58,6 +58,9 @@ extend-select = ["I"]
 [tool.zuban]
 strict = true
 
+[tool.uv.sources]
+great-docs = { git = "https://github.com/posit-dev/great-docs", rev = "b15f17ff6effc5eb963c7c288df9f8d46c8f72af" }
+
 [dependency-groups]
 dev = [
     "pre-commit>=4.4.0",
@@ -65,15 +68,11 @@ dev = [
     {include-group = "tests"},
 ]
 docs = [
-    # Pinning griffe until quartodoc has a new release that supports version >2.0.0
-    "griffe>=1.15.0,<2.0.0",
-    "ipykernel>=7.2.0",
-    "nbclient>=0.11.0",
-    "nbformat>=5.10.4",
+    "great-docs",
     "pandas>=2.3.3",
     "polars>=1.41.2",
     "pyarrow>=24.0.0",
-    "quartodoc>=0.11.2.dev2",
+    "rich>=15.0.0",
 ]
 nox = [
     "nox>=2026.8.10",
@@ -85,7 +84,3 @@ tests = [
     "responses>=0.26.1",
     "syrupy>=5.1.0",
 ]
-
-# This is only here to be able to render Yield
-[tool.uv.sources]
-quartodoc = { git = "https://github.com/machow/quartodoc", rev = "665734cf5db6dbd2fdd8a37b0dd1701f1e3fd734" }

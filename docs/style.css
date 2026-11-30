@@ -1,21 +1,4 @@
-/* Fix for tables */
-td:first-child {
-    text-wrap: nowrap;
-    text-size-adjust: 100%;
-}
-
-td:first-child a {
-    word-break: normal;
-}
-
-/* Constrain the width */
-@media (min-width: 1200px) {
-    .navbar-container {
-        max-width: 1140px;
-    }
-}
-
-/* Style the code cell output */
+/* Style the code cell output in Examples */
 div.cell-output {
     background-color: transparent;
     border: 1px solid #ddd;
@@ -24,22 +7,7 @@ div.cell-output {
     margin-bottom: 1.3em;
 }
 
-/* Background color for parameters etc */
-.doc-section dt code {
-    background: none;
-}
-
-.doc-section dt {
-    background-color: #c0ced0;
-    display: block;
-}
-
-/* No bold in bash commands */
+/* No bold in bash commands like uv etc. */
 .ex {
     font-weight: normal !important;
-}
-
-/* Increase title font size a bit */
-.navbar-title {
-    font-weight: 700 !important;
 }
