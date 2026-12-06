@@ -48,3 +48,10 @@ df = pl.DataFrame(data)
 # A quick look at the result
 print(df)
 ```
+
+## Checking integrity
+Distribution files can be verified with [Minisign](https://jedisct1.github.io/minisign/) using this public key:
+`U0z2coofk6p1rFhMg0tUDTBTmktaCy80P3VibOciygYQ+4RyZVZGF+oM`
+
+The command to verify a file is:
+`minisign -Vm <file> -P U0z2coofk6p1rFhMg0tUDTBTmktaCy80P3VibOciygYQ+4RyZVZGF+oM`
