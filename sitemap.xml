@@ -1,27 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://stefur.github.io/pxwebpy/index.html</loc>
-    <lastmod>2026-06-09T19:12:40.775Z</lastmod>
-  </url>
-  <url>
     <loc>https://stefur.github.io/pxwebpy/development.html</loc>
-    <lastmod>2026-06-09T19:12:40.775Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stefur.github.io/pxwebpy/reference/index.html</loc>
-    <lastmod>2026-06-09T19:13:00.213Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stefur.github.io/pxwebpy/reference/get_known_apis.html</loc>
-    <lastmod>2026-06-09T19:13:00.299Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stefur.github.io/pxwebpy/reference/PxApi.html</loc>
-    <lastmod>2026-06-09T19:13:00.297Z</lastmod>
+    <lastmod>2026-12-06T19:17:09.916Z</lastmod>
   </url>
   <url>
     <loc>https://stefur.github.io/pxwebpy/examples.html</loc>
-    <lastmod>2026-06-09T19:12:40.775Z</lastmod>
+    <lastmod>2026-12-06T19:17:09.916Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stefur.github.io/pxwebpy/reference/get_known_apis.html</loc>
+    <lastmod>2026-12-06T19:17:25.669Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stefur.github.io/pxwebpy/reference/index.html</loc>
+    <lastmod>2026-12-06T19:17:25.615Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stefur.github.io/pxwebpy/reference/KnownApi.html</loc>
+    <lastmod>2026-12-06T19:17:25.670Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stefur.github.io/pxwebpy/reference/PxApi.html</loc>
+    <lastmod>2026-12-06T19:17:25.668Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stefur.github.io/pxwebpy/reference/Show.html</loc>
+    <lastmod>2026-12-06T19:17:25.671Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stefur.github.io/pxwebpy/index.html</loc>
+    <lastmod>2026-12-06T19:17:09.916Z</lastmod>
   </url>
 </urlset>
