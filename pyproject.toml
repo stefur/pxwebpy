@@ -56,25 +56,8 @@ docstring-code-format = true
 [tool.ruff.lint]
 extend-select = ["I"]
 
-[tool.zuban]
-strict = true
-
-[tool.datamodel-codegen]
-input = "schemas/PxAPI-2.yml"
-input-file-type = "openapi"
-output = "src/pxweb/_generated/pxwebapi.py"
-snake-case-field = true
-strict-nullable = true
-output-model-type = "msgspec.Struct"
-target-python-version = "3.11"
-use-standard-collections = true
-use-union-operator = true
-use-msgspec-tagged-unions = true
-formatters = ["ruff-format", "ruff-check"]
-
 [dependency-groups]
 dev = [
-    "datamodel-codegen>=0.106.0",
     "pre-commit>=4.4.0",
     "pyyaml>=6.0.4",
     "types-pyyaml>=6.0.12.20261122",
